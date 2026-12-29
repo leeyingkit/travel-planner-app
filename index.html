@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trips – travel-planner</title>
+  <meta name="description" content="Plan your trips day by day.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F2F7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Trips">
+  <link rel="manifest" href="manifest.webmanifest?v=a014adb421">
+  <link rel="icon" href="icon.svg?v=a87a1b7dfe" type="image/svg+xml">
+  <!-- Applies the saved appearance before first paint (no flash). -->
+  <script src="theme.js?v=d62071f9dd"></script>
+  <link rel="stylesheet" href="styles.css?v=a140e6cc8a">
+  <script src="pyrun.js?v=891fec8169"></script>
+  <script src="pystd.js?v=7fae860217"></script>
+  <script src="server-code.js?v=27e27b0006"></script>
+  <script src="static-server.js?v=8a8ed3a916"></script>
+  <script type="module" src="app.js?v=abae6ad4fa"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="layers"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="hud" class="hud" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">travel-planner needs JavaScript to show your trips.</p></noscript>
+</body>
+</html>
